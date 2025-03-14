@@ -1,4 +1,4 @@
- **Functional Testing:**
+
 1. Successful login with a valid e-mail and password
 2. Login with an e-mail containing a dot before @ (example.test@mail.com)
 3. Login with an e-mail containing numbers (example123@mail.com)
@@ -23,30 +23,20 @@
 22. Login with an e-mail containing forbidden characters (exam!ple@mail.com)
 23. Login with an e-mail containing multiple consecutive dots (example..test@mail.com)
 24. Login with an excessively long e-mail 
-
- **Edge Cases:**
 25. Login with a single-character e-mail (a@mail.com)
 26. Login with an e-mail in another language (нова@пошта.юа)
-
- **Validation**
 27. Verify the functionality of the "Forgot Password" option
 28. Validate password recovery e-mail delivery
 29. Ensure the password reset link works (one-time use, expiration time, invalid link behavior)
 30. Ensure the password is not passed in the URL
-
- **UI/UX Testing**
 31. Check placeholder text in e-mail and password fields
 32. Check error messages display
 34. Test "Login" button functionality
 35. Test the "Show Password" button
 36. Check page language changes
 37. Ensure the Enter key submits the login form
-
- **Cross-Browser Testing**
 38. Test login functionality in different browsers (Chrome, Firefox, Safari, Edge, Opera)
 39. Test login with cookies enabled/disabled
-
-**Integration Testing**
 40. Verify login integration with the database
 41. Check the correct sending of e-mails for password recovery
 42. Validate correct JWT token generation upon login
