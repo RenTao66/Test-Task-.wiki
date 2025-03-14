@@ -23,6 +23,7 @@
 22. Login with an e-mail containing forbidden characters (exam!ple@mail.com)
 23. Login with an e-mail containing multiple consecutive dots (example..test@mail.com)
 24. Login with an excessively long e-mail 
+
 **Edge Cases:**
 25. Login with a single-character e-mail (a@mail.com)
 26. Login with an e-mail in another language (нова@пошта.юа)
